@@ -1,0 +1,12 @@
+diff --git a/src/os/memstore/CMakeLists.txt b/src/os/memstore/CMakeLists.txt
+index ed4b85ece30..6f4eb2c99cc 100644
+--- a/src/os/memstore/CMakeLists.txt
++++ b/src/os/memstore/CMakeLists.txt
+@@ -1,6 +1,6 @@
+ include(CheckCXXCompilerFlag)
+ 
+-add_library(memstore
++add_library(memstore STATIC
+   MemStore.cc)
+ target_link_libraries(memstore PRIVATE os)
+ check_cxx_compiler_flag("-Wno-maybe-uninitialized"

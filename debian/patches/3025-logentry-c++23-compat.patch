@@ -1,0 +1,12 @@
+diff --git a/src/common/LogEntry.cc b/src/common/LogEntry.cc
+index 163254c2e..ee132cbb4 100644
+--- a/src/common/LogEntry.cc
++++ b/src/common/LogEntry.cc
+@@ -76,7 +76,6 @@ int clog_type_to_syslog_level(clog_type t)
+       return LOG_CRIT;
+     default:
+       ceph_abort();
+-      return 0;
+   }
+ }
+ 

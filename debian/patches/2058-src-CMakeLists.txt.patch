@@ -1,0 +1,15 @@
+diff --git a/src/CMakeLists.txt b/src/CMakeLists.txt
+index a93a38d75..410dc6416 100644
+--- a/src/CMakeLists.txt
++++ b/src/CMakeLists.txt
+@@ -1172,8 +1172,8 @@ endif(WITH_RBD)
+ if(WITH_RADOSGW)
+   if(WITH_RADOSGW_SELECT_PARQUET OR WITH_RADOSGW_ARROW_FLIGHT)
+     if(WITH_SYSTEM_ARROW)
+-      find_package(Arrow 9 REQUIRED QUIET)
+-      find_package(Parquet 9 REQUIRED QUIET)
++      find_package(Arrow REQUIRED QUIET)
++      find_package(Parquet REQUIRED QUIET)
+     else()
+       # find arrow's dependencies
+       if (WITH_SYSTEM_UTF8PROC)

@@ -1,0 +1,13 @@
+diff --git a/src/os/CMakeLists.txt b/src/os/CMakeLists.txt
+index 5fc57343ced..cd12a8313a6 100644
+--- a/src/os/CMakeLists.txt
++++ b/src/os/CMakeLists.txt
+@@ -18,7 +18,7 @@ if(WITH_BLUESTORE)
+ endif()
+ 
+ if(WITH_FUSE)
+-  add_library(fusestore
++  add_library(fusestore STATIC
+     FuseStore.cc)
+   target_link_libraries(fusestore
+     PRIVATE FUSE::FUSE)
