@@ -5,6 +5,6 @@ usr/include/cephfs/metrics/Types.h
 usr/include/cephfs/dump.h
 usr/include/cephfs/json.h
 usr/include/cephfs/keys_and_values.h
-usr/lib/libcephfs.so
-usr/lib/libcephfs_proxy.so
-usr/lib/pkgconfig/cephfs.pc
+usr/lib/*/libcephfs.so
+usr/lib/*/libcephfs_proxy.so
+usr/lib/*/pkgconfig/cephfs.pc
