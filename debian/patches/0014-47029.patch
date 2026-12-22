@@ -1,0 +1,13 @@
+diff --git a/src/rgw/CMakeLists.txt b/src/rgw/CMakeLists.txt
+index aebcc19d5..068d9aa2f 100644
+--- a/src/rgw/CMakeLists.txt
++++ b/src/rgw/CMakeLists.txt
+@@ -502,7 +502,7 @@ set(rgw_schedulers_srcs
+ 
+ add_library(rgw_schedulers STATIC ${rgw_schedulers_srcs})
+ target_link_libraries(rgw_schedulers
+-  PUBLIC dmclock::dmclock Boost::context)
++  PUBLIC dmclock::dmclock Boost::context -lstdc++)
+ if(COMPILER_SUPPORTS_VLA_ERROR)
+   target_compile_options(rgw_schedulers PRIVATE
+     $<$<COMPILE_LANGUAGE:CXX>:-Werror=vla>)
